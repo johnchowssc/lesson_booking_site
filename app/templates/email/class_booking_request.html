@@ -4,12 +4,32 @@ You have been placed on the booking list for:
 </p>
 <p>{{ class_slot.class_name }} at {{ class_slot.time.strftime('%H:%M') }} on {{ class_slot.date.strftime('%d %b %Y %a') }}.</p>
 <p>Payment status is: {{ student.paid }}</p>
+
 <p>If you have already paid, thank you! If you haven't, please confirm your spot by paying in advance at: </p>
 <a href="https://sydneysabre.com/shop/">the Sydney Sabre Shop</a>
-<p>and await a confirmation email from us.</p>  
-<p>You can also pay by direct transfer and email us at info@sydneysabre.com; EFT details are:</p>
-<p>Sydney Sabre</p>
-<p>BSB 112-879</p>
-<p>Acc 423 370 775</p>
+<p>and await a confirmation email from us.</p>
+
+<p>You can also pay by direct EFT transfer and email us at info@sydneysabre.com. EFT details are:</p>
+
+<style>
+  .bank-intro {
+    margin-bottom: 4px;
+    font-weight: bold;
+  }
+  .bank-details {
+    margin-top: 0;
+    padding-left: 0;
+    list-style: none;
+    line-height: 1.4;
+  }
+</style>
+
+<p class="bank-intro">Direct Deposit Details:</p>
+<ul class="bank-details">
+  <li>Account Name: Sydney Sabre</li>
+  <li>BSB: 112-879</li>
+  <li>Account Number: 423 370 775</li>
+</ul>
+
 <p>Sincerely,</p>
 <p>Sydney Sabre</p>
