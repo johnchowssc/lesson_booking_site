@@ -6,6 +6,11 @@ Payment status is: {{ slot.paid }}
 
 If you don't already have a lesson pass, please confirm your spot by paying in advance at https://sydneysabre.com/shop/ and await a confirmation email from us.
 
+You can also pay by direct transfer and email us at info@sydneysabre.com; EFT details are:
+Sydney Sabre
+BSB 112-879
+Acc 423 370 775
+
 Sincerely,
 
 Sydney Sabre
